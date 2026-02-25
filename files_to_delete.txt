@@ -1,0 +1,5 @@
+src/components/atoms/CredCard/CredCard.css
+src/components/atoms/SectionLabel/SectionLabel.css
+src/components/atoms/ServiceCard/ServiceCard.css
+src/components/Footer/Footer.css
+src/components/Services/Services.css

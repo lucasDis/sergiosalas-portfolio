@@ -1,0 +1,9 @@
+.page-section {
+  padding-top: 5rem; /* pt-20 */
+}
+
+@media (min-width: 1024px) {
+  .page-section {
+    padding-top: 6rem; /* lg:pt-24 */
+  }
+}
